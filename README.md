@@ -2,7 +2,7 @@
 
 End-to-end analysis of the Brazilian E-Commerce Public Dataset by Olist (available on Kaggle) using MySQL and Power BI.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png?v=2)
 [Download Power BI Report (.pbix)](https://drive.google.com/file/d/1UcILRZiQxs03avuvMzLz3Z6_i1RBZ58R/view?usp=sharing)
 
 ## Objective
